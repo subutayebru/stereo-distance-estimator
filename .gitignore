@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.mov
+*.csv
+
+# Model weights and large binaries
+yolo*.pt
+*.onnx
+
+# Runtime output
+output*/
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
